@@ -1,11 +1,12 @@
 {
   "schema_version": "1.2",
   "name": "biz-scrape-fixture",
-  "version": "1.2",
+  "version": "1.3",
   "satisfies": "biz-scrape-fixture@1.1",
   "required_files": [
     "LICENSE",
     "eval/grade.py",
+    "eval/expect.py",
     "eval/expected.json",
     "SHA256SUMS",
     "evals/easy.json",
