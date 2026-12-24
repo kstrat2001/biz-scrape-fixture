@@ -159,7 +159,9 @@
     "optional": {
       "services": [
         [
-          "free safety check"
+          "free safety check",
+          "safety check",
+          "a free safety check"
         ],
         [
           "same-day service"
@@ -311,7 +313,9 @@
     "optional": {
       "services": [
         [
-          "free safety check"
+          "free safety check",
+          "safety check",
+          "a free safety check"
         ],
         [
           "same-day service"

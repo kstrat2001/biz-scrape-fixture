@@ -105,6 +105,6 @@ for case, c in CASES.items():
         "services": c["services"],
         "area_served": [["Marrow Falls"], ["Linden Valley", "the Linden Valley"]],
         "prices": c["prices"],
-        "optional": {"services": [["free safety check"], ["same-day service"]]},
+        "optional": {"services": [["free safety check", "safety check", "a free safety check"], ["same-day service"]]},
     }
 (ROOT / "eval" / "expected.json").write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")

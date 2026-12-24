@@ -6,7 +6,7 @@
   "role": "web-probe",
   "role_sha256": {
     "eval/roles/web-probe.json": "553e7d60c5bc01d1c5328dcbff97727a51d461a1e6f419475f55d67aacd37320",
-    "eval/roles/web-probe.md": "20ba0c8c8914ce75d9abd78c1c0024ad975d4da977adcfd996ecd66f75fbdf52"
+    "eval/roles/web-probe.md": "9ace5f666b3e7eacecd8f9ab356494b68e19359d200eab60805c28c8653305e4"
   },
   "reply_room": "context: the run's context window (the profile's n_ctx) minus the prompt. Context is the run's configuration, recorded with it, not part of the eval.",
   "cases": [

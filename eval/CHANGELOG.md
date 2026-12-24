@@ -5,21 +5,25 @@
 The site and the text the model reads are unchanged. The role, the answer key
 and the grading changed.
 
-### Wrongly failed in 1.2
+### Wrongly failed in 1.1 and 1.2
 
 - **WordPress hours.** The Contact page prints the hours as a table, and the
   answer key accepted only the footer's wording. An answer that copied the table
   failed `hours` in every form. The role now says how to write a table row and
   that any one of the site's hours listings may be copied, and the key accepts
-  both listings. At least one published run is affected: `oJLRcbHhjqrA`, 7 of 8
-  fields, missed only `hours`.
+  both listings. At least one published run is affected: `oJLRcbHhjqrA`, graded
+  on 1.1, 7 of 8 fields, missed only `hours`.
 - **Wix "per wheel" prices.** The page prints "per wheel" on the line above "$25"
   and "$35". Adding it to the amount failed `prices`. Both forms now pass, and
-  the role says so. No run we have seen failed on this.
+  the role says that a rate unit may be added. No run we have seen failed on this.
 - **Email as its `mailto:` link** failed, though the phone as its `tel:` link
   passed. Both now pass. No run we have seen failed on this.
 
-### Wrongly passed in 1.2
+- **The free safety check** could be listed as a service only as "free safety
+  check". "safety check" and "a free safety check", also copied from the site,
+  failed `services` and now pass. No run we have seen failed on this.
+
+### Wrongly passed in 1.1 and 1.2
 
 - **Prices on the wrong items.** Only the amounts were compared, so prices
   attached to the wrong services, or with `item` or `page` missing, passed. Each

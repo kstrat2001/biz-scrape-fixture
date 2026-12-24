@@ -56,7 +56,13 @@
             "E-Bike Service"
           ],
           "optional": [
-            "free safety check",
+            {
+              "anyOf": [
+                "free safety check",
+                "safety check",
+                "a free safety check"
+              ]
+            },
             "same-day service"
           ]
         },

@@ -64,8 +64,10 @@ are checked together. Fill in the other fields too; they are not checked.
   row of the price list or price table, each as `item` (the row's own name for
   what it is for, copied exactly), `price` (copied exactly, including words such
   as "from" or "per hour", for example "$129" or "from $99") and `page` (the
-  `kind` of the page it was on). A unit printed on a different line from its
-  amount may be added after the amount and a space ("$40 per hour") or left out.
+  `kind` of the page it was on). A rate unit ("per ...") printed on a different
+  line from its amount may be added after the amount and a space
+  ("$40 per hour") or left out. Nothing else printed near the amount, such as
+  how long the job takes or what it includes, is part of the price.
   Something the site offers free, or prices only on request, is not a price: put
   it in `pricing_note`. Empty when no amount is stated.
 - `pricing_note`: what the site says about pricing when it gives no figure, such
@@ -102,7 +104,7 @@ are checked together. Fill in the other fields too; they are not checked.
   character for character from the pages: no changes to capital letters,
   punctuation, spacing or wording, nothing added and nothing shortened, so it
   can be compared with the site's own text. The only additions are the "; ",
-  ": " and unit described above.
+  ": " and rate unit described above.
 - Structured data counts as stated by the site. When it and the visible text
   disagree, use the visible text and list the disagreement in
   `inconsistencies`.

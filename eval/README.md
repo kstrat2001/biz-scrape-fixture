@@ -18,7 +18,8 @@ equals one accepted spelling exactly: case, punctuation and spacing all count.
   joined by ": ". The row as printed, with its bars, or with a space, a bar or
   a tab between the cells is accepted too.
 - **Services and area served:** every required item once, in any order. A free
-  safety check and same-day service may be listed. Any other extra fails.
+  safety check (with or without "free" or "a free") and same-day service may be
+  listed, once each. Any other extra fails.
 - **Prices:** one entry per price row, and `item`, `price` and `page` must match
   in the same entry. Wix prints "per wheel" on the line above the amount, so
   both "$25" and "$25 per wheel" are accepted there.
