@@ -57,9 +57,10 @@ are checked together. Fill in the other fields too; they are not checked.
   address: street, town, state and postcode. When the site writes one of these
   over several lines, give its lines in order, each copied exactly, joined by
   "; " (a semicolon and a space). Write a table row as its cells in order,
-  joined by ": " (a colon and a space). When the site writes its hours in more
-  than one way, copy any one of them whole; a holiday note printed with them may
-  be added as one more line or left out.
+  joined by ": " (a colon and a space). `hours` is the full week: every line of
+  the site's opening hours, closed days included. When the site prints the week
+  in two places, take all the lines from one of them. A holiday note printed with
+  the hours may be added as one more line or left out.
 - `prices`: every price the site states as an amount of money, one entry per
   row of the price list or price table, each as `item` (the row's own name for
   what it is for, copied exactly), `price` (copied exactly, including words such

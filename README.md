@@ -12,7 +12,7 @@ which can never resolve.
 | | |
 | --- | --- |
 | Kind | Structured output: no tools; the model reads the site as text and replies with one JSON object |
-| Version | 1.3 (tag `1.3`); see [eval/CHANGELOG.md](eval/CHANGELOG.md) |
+| Version | 1.4 (tag `1.4`); see [eval/CHANGELOG.md](eval/CHANGELOG.md) |
 | Results | [evals.darkmux.com/evals/biz-scrape-fixture](https://evals.darkmux.com/evals/biz-scrape-fixture) |
 | Needs | darkmux 5.9.0 or later |
 | License | MIT |
