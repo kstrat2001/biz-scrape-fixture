@@ -1,5 +1,23 @@
 # Changelog
 
+## 1.4
+
+Only the role text changed. The site, the answer key and the grading are the
+same as in 1.3.
+
+### Wrongly failed in 1.3
+
+- **Hours.** 1.3 told the model to "copy any one of them whole" when the site
+  writes its hours in more than one way. That can be read as "copy one line", and
+  Claude Haiku 5.5 did so: it gave only the Tuesday to Friday line in 5 of 6 runs,
+  after listing the whole week in 6 of 6 runs on 1.2. The role now asks for the
+  full week, closed days included, from one of the places that print it. No run
+  was published on 1.3.
+
+### Results from earlier versions
+
+- 1.3 results need new runs. For older ones, see 1.3 below.
+
 ## 1.3
 
 The site and the text the model reads are unchanged. The role, the answer key
