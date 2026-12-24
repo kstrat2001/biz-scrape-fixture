@@ -7,11 +7,15 @@ anyOf. Stdlib only.
 import json
 import pathlib
 
-HERE = pathlib.Path(__file__).resolve().parent.parent
+HERE = pathlib.Path(__file__).resolve().parents[2]
 
 
 def one(spellings):
     return spellings[0] if len(spellings) == 1 else {"anyOf": spellings}
+
+
+def entry(item):
+    return {k: one(v) for k, v in item.items()} if isinstance(item, dict) else one(item)
 
 
 exact = json.loads((HERE / "eval" / "expected.json").read_text())
@@ -20,8 +24,7 @@ for case, fields in exact.items():
     optional = fields.pop("optional")
     expect = {}
     for k, v in fields.items():
-        if isinstance(v[0], list):
-            entry = (lambda g: {"price": one(g)}) if k == "prices" else one
+        if isinstance(v[0], (list, dict)):
             expect[k] = {"items": [entry(g) for g in v],
                          "optional": [entry(g) for g in optional.get(k, [])]}
         else:

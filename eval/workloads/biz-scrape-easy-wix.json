@@ -17,7 +17,12 @@
             "5415550142"
           ]
         },
-        "email": "hello@copperleaf-cycles.example",
+        "email": {
+          "anyOf": [
+            "hello@copperleaf-cycles.example",
+            "mailto:hello@copperleaf-cycles.example"
+          ]
+        },
         "address": {
           "anyOf": [
             "418 Tannery Row, Unit B\nMarrow Falls, OR 97999",
@@ -70,52 +75,68 @@
         "prices": {
           "items": [
             {
+              "item": "Basic Tune-Up",
               "price": {
                 "anyOf": [
                   "$79",
                   "$79 79 US dollars"
                 ]
-              }
+              },
+              "page": "services"
             },
             {
+              "item": "Full Overhaul",
               "price": {
                 "anyOf": [
                   "from $189",
                   "from $189 from 189 US dollars"
                 ]
-              }
+              },
+              "page": "services"
             },
             {
+              "item": "Flat Tire Repair",
               "price": {
                 "anyOf": [
                   "$15",
                   "$15 15 US dollars"
                 ]
-              }
+              },
+              "page": "services"
             },
             {
+              "item": "Wheel Truing",
               "price": {
                 "anyOf": [
                   "$25",
-                  "$25 25 US dollars"
+                  "$25 25 US dollars",
+                  "$25 per wheel",
+                  "$25 25 US dollars per wheel"
                 ]
-              }
+              },
+              "page": "services"
             },
             {
+              "item": "Brake Service",
               "price": {
                 "anyOf": [
                   "$35",
-                  "$35 35 US dollars"
+                  "$35 35 US dollars",
+                  "$35 per wheel",
+                  "$35 35 US dollars per wheel"
                 ]
-              }
+              },
+              "page": "services"
             },
             {
+              "item": "Bike Fitting",
               "price": {
                 "anyOf": [
                   "$120",
                   "$120 120 US dollars"
                 ]
-              }
+              },
+              "page": "services"
             }
           ],
           "optional": []

@@ -1,14 +1,13 @@
 #!/usr/bin/env python3
-"""The workloads in eval/workloads/ are generated from eval/expected.json, the
-one answer key: a workload edited by hand, or an answer key edited without
-regenerating them, fails here. Stdlib only."""
+"""eval/expected.json comes from make_exact.py and the workloads come from it: a
+file edited by hand, or one not regenerated, fails here. Stdlib only."""
 import json
 import pathlib
 import subprocess
 import sys
 import tempfile
 
-HERE = pathlib.Path(__file__).resolve().parent.parent
+HERE = pathlib.Path(__file__).resolve().parents[2]
 failed = 0
 
 
@@ -20,11 +19,12 @@ def check(name, ok):
 
 with tempfile.TemporaryDirectory() as tmp:
     root = pathlib.Path(tmp)
-    (root / "tools").mkdir()
-    (root / "eval").mkdir()
-    (root / "tools" / "make_workloads.py").write_text((HERE / "tools" / "make_workloads.py").read_text())
-    (root / "eval" / "expected.json").write_text((HERE / "eval" / "expected.json").read_text())
-    subprocess.run([sys.executable, str(root / "tools" / "make_workloads.py")], check=True)
+    (root / "eval" / "tools").mkdir(parents=True)
+    for name in ("make_exact.py", "make_workloads.py"):
+        (root / "eval" / "tools" / name).write_text((HERE / "eval" / "tools" / name).read_text())
+        subprocess.run([sys.executable, str(root / "eval" / "tools" / name)], check=True)
+    check("expected.json is what make_exact.py writes",
+          (HERE / "eval" / "expected.json").read_text() == (root / "eval" / "expected.json").read_text())
     fresh = sorted((root / "eval" / "workloads").glob("*.json"))
     committed = sorted((HERE / "eval" / "workloads").glob("*.json"))
     check("the same workloads are committed as generated", [p.name for p in fresh] == [p.name for p in committed])

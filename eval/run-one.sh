@@ -1,7 +1,7 @@
 #!/bin/sh
 # One graded run of an eval case. Appends one line to results.jsonl.
-# Usage: run-one.sh <eval> <case> <profile> <run-label>
-#   e.g. run-one.sh easy wordpress wp-17b-16k 17b-easy-wordpress-1
+# Usage: eval/run-one.sh <eval> <case> <profile> <run-label>
+#   e.g. eval/run-one.sh easy wordpress wp-17b-16k 17b-easy-wordpress-1
 #
 # A case with an `input` (the easy tier) is the committed model input: its
 # hash is checked against SHA256SUMS, then it goes to the eval's role through
@@ -10,7 +10,7 @@
 # (the fixture's pinned role is installed into it),
 # darkmux on PATH, and python3 (for this harness and the grader).
 set -eu
-here=$(cd "$(dirname "$0")" && pwd)
+here=$(cd "$(dirname "$0")/.." && pwd)
 eval_id=$1 case=$2 profile=$3 label=$4
 manifest=$here/evals/$eval_id.json
 field() {

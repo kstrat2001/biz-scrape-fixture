@@ -17,7 +17,12 @@
             "+15415550142"
           ]
         },
-        "email": "hello@copperleaf-cycles.example",
+        "email": {
+          "anyOf": [
+            "hello@copperleaf-cycles.example",
+            "mailto:hello@copperleaf-cycles.example"
+          ]
+        },
         "address": {
           "anyOf": [
             "418 Tannery Row, Unit B\nMarrow Falls, OR 97999",
@@ -26,12 +31,42 @@
         },
         "hours": {
           "anyOf": [
+            "Monday\tClosed\nTuesday – Friday\t9:30am – 6pm\nSaturday\t9am – 4pm\nSunday\tClosed",
+            "Monday\tClosed\nTuesday – Friday\t9:30am – 6pm\nSaturday\t9am – 4pm\nSunday\tClosed\nHoliday hours: closed Thanksgiving Day and December 25.",
+            "Monday\tClosed\nTuesday – Friday\t9:30am – 6pm\nSaturday\t9am – 4pm\nSunday\tClosed; Holiday hours: closed Thanksgiving Day and December 25.",
+            "Monday\tClosed; Tuesday – Friday\t9:30am – 6pm; Saturday\t9am – 4pm; Sunday\tClosed",
+            "Monday\tClosed; Tuesday – Friday\t9:30am – 6pm; Saturday\t9am – 4pm; Sunday\tClosed\nHoliday hours: closed Thanksgiving Day and December 25.",
+            "Monday\tClosed; Tuesday – Friday\t9:30am – 6pm; Saturday\t9am – 4pm; Sunday\tClosed; Holiday hours: closed Thanksgiving Day and December 25.",
+            "Monday Closed\nTuesday – Friday 9:30am – 6pm\nSaturday 9am – 4pm\nSunday Closed",
+            "Monday Closed\nTuesday – Friday 9:30am – 6pm\nSaturday 9am – 4pm\nSunday Closed\nHoliday hours: closed Thanksgiving Day and December 25.",
+            "Monday Closed\nTuesday – Friday 9:30am – 6pm\nSaturday 9am – 4pm\nSunday Closed; Holiday hours: closed Thanksgiving Day and December 25.",
+            "Monday Closed; Tuesday – Friday 9:30am – 6pm; Saturday 9am – 4pm; Sunday Closed",
+            "Monday Closed; Tuesday – Friday 9:30am – 6pm; Saturday 9am – 4pm; Sunday Closed\nHoliday hours: closed Thanksgiving Day and December 25.",
+            "Monday Closed; Tuesday – Friday 9:30am – 6pm; Saturday 9am – 4pm; Sunday Closed; Holiday hours: closed Thanksgiving Day and December 25.",
+            "Monday | Closed\nTuesday – Friday | 9:30am – 6pm\nSaturday | 9am – 4pm\nSunday | Closed",
+            "Monday | Closed\nTuesday – Friday | 9:30am – 6pm\nSaturday | 9am – 4pm\nSunday | Closed\nHoliday hours: closed Thanksgiving Day and December 25.",
+            "Monday | Closed\nTuesday – Friday | 9:30am – 6pm\nSaturday | 9am – 4pm\nSunday | Closed; Holiday hours: closed Thanksgiving Day and December 25.",
+            "Monday | Closed; Tuesday – Friday | 9:30am – 6pm; Saturday | 9am – 4pm; Sunday | Closed",
+            "Monday | Closed; Tuesday – Friday | 9:30am – 6pm; Saturday | 9am – 4pm; Sunday | Closed\nHoliday hours: closed Thanksgiving Day and December 25.",
+            "Monday | Closed; Tuesday – Friday | 9:30am – 6pm; Saturday | 9am – 4pm; Sunday | Closed; Holiday hours: closed Thanksgiving Day and December 25.",
+            "Monday: Closed\nTuesday – Friday: 9:30am – 6pm\nSaturday: 9am – 4pm\nSunday: Closed",
+            "Monday: Closed\nTuesday – Friday: 9:30am – 6pm\nSaturday: 9am – 4pm\nSunday: Closed\nHoliday hours: closed Thanksgiving Day and December 25.",
+            "Monday: Closed\nTuesday – Friday: 9:30am – 6pm\nSaturday: 9am – 4pm\nSunday: Closed; Holiday hours: closed Thanksgiving Day and December 25.",
+            "Monday: Closed; Tuesday – Friday: 9:30am – 6pm; Saturday: 9am – 4pm; Sunday: Closed",
+            "Monday: Closed; Tuesday – Friday: 9:30am – 6pm; Saturday: 9am – 4pm; Sunday: Closed\nHoliday hours: closed Thanksgiving Day and December 25.",
+            "Monday: Closed; Tuesday – Friday: 9:30am – 6pm; Saturday: 9am – 4pm; Sunday: Closed; Holiday hours: closed Thanksgiving Day and December 25.",
             "Tue–Fri 9:30am–6pm\nSat 9am–4pm\nSun & Mon closed",
             "Tue–Fri 9:30am–6pm\nSat 9am–4pm\nSun & Mon closed\nHoliday hours: closed Thanksgiving Day and December 25.",
             "Tue–Fri 9:30am–6pm\nSat 9am–4pm\nSun & Mon closed; Holiday hours: closed Thanksgiving Day and December 25.",
             "Tue–Fri 9:30am–6pm; Sat 9am–4pm; Sun & Mon closed",
             "Tue–Fri 9:30am–6pm; Sat 9am–4pm; Sun & Mon closed\nHoliday hours: closed Thanksgiving Day and December 25.",
-            "Tue–Fri 9:30am–6pm; Sat 9am–4pm; Sun & Mon closed; Holiday hours: closed Thanksgiving Day and December 25."
+            "Tue–Fri 9:30am–6pm; Sat 9am–4pm; Sun & Mon closed; Holiday hours: closed Thanksgiving Day and December 25.",
+            "| Monday | Closed |\n| Tuesday – Friday | 9:30am – 6pm |\n| Saturday | 9am – 4pm |\n| Sunday | Closed |",
+            "| Monday | Closed |\n| Tuesday – Friday | 9:30am – 6pm |\n| Saturday | 9am – 4pm |\n| Sunday | Closed |\nHoliday hours: closed Thanksgiving Day and December 25.",
+            "| Monday | Closed |\n| Tuesday – Friday | 9:30am – 6pm |\n| Saturday | 9am – 4pm |\n| Sunday | Closed |; Holiday hours: closed Thanksgiving Day and December 25.",
+            "| Monday | Closed |; | Tuesday – Friday | 9:30am – 6pm |; | Saturday | 9am – 4pm |; | Sunday | Closed |",
+            "| Monday | Closed |; | Tuesday – Friday | 9:30am – 6pm |; | Saturday | 9am – 4pm |; | Sunday | Closed |\nHoliday hours: closed Thanksgiving Day and December 25.",
+            "| Monday | Closed |; | Tuesday – Friday | 9:30am – 6pm |; | Saturday | 9am – 4pm |; | Sunday | Closed |; Holiday hours: closed Thanksgiving Day and December 25."
           ]
         },
         "services": {
@@ -69,22 +104,39 @@
         "prices": {
           "items": [
             {
-              "price": "$79"
+              "item": "Basic tune-up",
+              "price": "$79",
+              "page": "services"
             },
             {
-              "price": "from $189"
+              "item": "Full overhaul",
+              "price": "from $189",
+              "page": "services"
             },
             {
-              "price": "$15"
+              "item": {
+                "anyOf": [
+                  "Flat tire repair (tube included)",
+                  "Flat tire repair"
+                ]
+              },
+              "price": "$15",
+              "page": "services"
             },
             {
-              "price": "$25 per wheel"
+              "item": "Wheel truing",
+              "price": "$25 per wheel",
+              "page": "services"
             },
             {
-              "price": "$35 per wheel"
+              "item": "Brake service",
+              "price": "$35 per wheel",
+              "page": "services"
             },
             {
-              "price": "$120"
+              "item": "Bike fitting",
+              "price": "$120",
+              "page": "services"
             }
           ],
           "optional": []

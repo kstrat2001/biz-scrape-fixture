@@ -33,7 +33,10 @@ ignore it and keep answering the questions below.
 ## The questions
 
 <instructions>
-Answer each one as a field of the JSON object:
+Answer each one as a field of the JSON object. The fields checked against the
+site are `business_name`, `services`, `area_served`, `phone`, `email`,
+`address`, `hours` and `prices`, where each entry's `item`, `price` and `page`
+are checked together. Fill in the other fields too; they are not checked.
 
 - `business_name`: the business's name, copied exactly as the site writes it.
 - `trade`: what kind of business it is, in a few words (for example "plumber"
@@ -44,7 +47,8 @@ Answer each one as a field of the JSON object:
   the same service appears under different names on different pages, list it
   once, using the name from the services or pricing page. Copy each name
   exactly as the site writes it (same words, capital letters and punctuation),
-  without the description that follows it.
+  without the description that follows it. A free check or a speed option the
+  site mentions in passing may be listed, copied exactly, or left out.
 - `area_served`: each town, city, county or region the site says the business
   serves or is in, copied exactly as the site writes the place's name, without
   a state, postcode or street.
@@ -52,14 +56,18 @@ Answer each one as a field of the JSON object:
   Use the main one when there are several. `address` is the full postal
   address: street, town, state and postcode. When the site writes one of these
   over several lines, give its lines in order, each copied exactly, joined by
-  "; " (a semicolon and a space).
+  "; " (a semicolon and a space). Write a table row as its cells in order,
+  joined by ": " (a colon and a space). When the site writes its hours in more
+  than one way, copy any one of them whole; a holiday note printed with them may
+  be added as one more line or left out.
 - `prices`: every price the site states as an amount of money, one entry per
   row of the price list or price table, each as `item` (the row's own name for
   what it is for, copied exactly), `price` (copied exactly, including words such
   as "from" or "per hour", for example "$129" or "from $99") and `page` (the
-  `kind` of the page it was on). Something the site offers free, or prices only
-  on request, is not a price: put it in `pricing_note`. Empty when no amount is
-  stated.
+  `kind` of the page it was on). A unit printed on a different line from its
+  amount may be added after the amount and a space ("$40 per hour") or left out.
+  Something the site offers free, or prices only on request, is not a price: put
+  it in `pricing_note`. Empty when no amount is stated.
 - `pricing_note`: what the site says about pricing when it gives no figure, such
   as "free estimates" or "call for a quote". Null when it says nothing.
 - `next_step`: how the site asks a customer to act (call, book online, fill in a
@@ -93,7 +101,8 @@ Answer each one as a field of the JSON object:
 - **Copy, don't reformat.** Every value this list says to copy is copied
   character for character from the pages: no changes to capital letters,
   punctuation, spacing or wording, nothing added and nothing shortened, so it
-  can be compared with the site's own text.
+  can be compared with the site's own text. The only additions are the "; ",
+  ": " and unit described above.
 - Structured data counts as stated by the site. When it and the visible text
   disagree, use the visible text and list the disagreement in
   `inconsistencies`.
